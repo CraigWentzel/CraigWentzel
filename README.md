@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Craig Wentzel 👋
 
-<!--
-**CraigWentzel/CraigWentzel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**C# / .NET & SQL Server Backend Developer** focused on building reliable business workflows, automated data pipelines, and database monitoring tools.
 
-Here are some ideas to get you started:
+### Featured Enterprise .NET & SQL Server Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Architecture & Tech Stack | Business Problem Solved |
+| :--- | :--- | :--- |
+| **[Automated Data Sync & Reconciliation Engine](https://github.com)** | ASP.NET Core (.NET 10), `BackgroundService`, ADO.NET (`Microsoft.Data.SqlClient`), SQL Server | Watches drop folders for supplier invoice CSVs, validates business rules inside atomic `SqlTransaction` blocks, logs row-level rejections, and supports clean correction re-runs. |
+| **[Enterprise Data Hub](https://github.com)** *(Update link to exact repo)* | C#, ASP.NET Core, SQL Server | Streamlines internal Purchase Order (PO) and expense approval workflows with structured state tracking and audit visibility. |
+| **[SQL Server Health Monitor](https://github.com)** | ASP.NET Core Web API (.NET 10), ADO.NET, SQL Server Catalog Views (`sys.databases`, `sys.master_files`) | Provides real-time, read-only visibility into database availability states and allocated storage sizes with resilient `503` error handling. |
+
+### Core Technical Skills
+- **Languages & Frameworks:** C#, .NET 10, ASP.NET Core Web API, Background Services (`IHostedService`), JavaScript (ES6+), HTML5/CSS3
+- **Database & Data Access:** SQL Server, T-SQL, ADO.NET (`Microsoft.Data.SqlClient`), Transactional Integrity (`SqlTransaction`), System Catalog Views
+- **Tools & Workflow:** Visual Studio 2026, SQL Server Management Studio (SSMS), Git & GitHub
